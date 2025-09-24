@@ -351,65 +351,14 @@ npm run dev
 * Respect website Terms of Service and robots.txt.
 
 ---
-### demo
-
-
-## backend
-```
-backend
-npm run start:dev
-```
-<img width="1919" height="1008" alt="image" src="https://github.com/user-attachments/assets/242ca7f6-aae5-4ab0-a0cc-c221a124ebf6" />
-
-```
-crawler
-npm run scrape:navigation -- --backend http://localhost:4000 --apikey supersecretkey
-```
-<img width="1683" height="807" alt="image" src="https://github.com/user-attachments/assets/d4e3539e-7bd4-4fbb-83ce-8e2dacde01d1" />
-<img width="1654" height="841" alt="image" src="https://github.com/user-attachments/assets/0c7f47cc-839b-45c2-ad40-56695056b9ec" />
-
-```
-crawler
-npm run scrape:categories -- --backend http://localhost:4000 --apikey supersecretkey
-```
-
-<img width="1668" height="797" alt="image" src="https://github.com/user-attachments/assets/dad6f0dd-e362-4be8-9ba9-56e43360e41d" />
-<img width="1632" height="749" alt="image" src="https://github.com/user-attachments/assets/606a546d-3ab6-4533-9375-da7f27863608" />
-
-```
-crawler
-npm run scrape:productList -- --backend http://localhost:4000 --apikey supersecretkey
-```
-
-<img width="1297" height="712" alt="image" src="https://github.com/user-attachments/assets/229274e2-8d97-4f4b-9c4d-2b6b06ce902d" />
-<img width="1637" height="663" alt="image" src="https://github.com/user-attachments/assets/e847e2e0-2f9b-4b3a-827a-5b39c8ceebf5" />
-
-```
-crawler
-npm run scrape:productDetails -- --backend http://localhost:4000 --apikey supersecretkey
-```
-
-<img width="1633" height="642" alt="image" src="https://github.com/user-attachments/assets/3153a425-6eeb-4e63-bdee-46049ae8fdfe" />
-<img width="1626" height="614" alt="image" src="https://github.com/user-attachments/assets/76d3c34d-2685-4ed9-8241-ef529211da86" />
-
-
-## frontend
-
-<img width="1919" height="871" alt="navigation" src="https://github.com/user-attachments/assets/2cc5eb2d-b574-4a48-a575-c584c30d63fa" />
-<img width="1891" height="867" alt="Categories" src="https://github.com/user-attachments/assets/dfff3f22-10ee-441b-be75-f1d18bc3c581" />
-<img width="1888" height="867" alt="categories" src="https://github.com/user-attachments/assets/aca653c7-6c0c-48a1-9f54-7240da9c7af0" />
-<img width="1895" height="873" alt="categories" src="https://github.com/user-attachments/assets/4ffbc5d4-879b-49c6-9c6f-f2c27371cebb" />
-<img width="1919" height="857" alt="products" src="https://github.com/user-attachments/assets/fe95386f-7a5d-4b59-8872-f48d7b2ae292" />
-<img width="1919" height="868" alt="products" src="https://github.com/user-attachments/assets/a97d34b0-31a7-4b33-89fe-b49c826c366e" />
-
-
-
-
-## database
-
-<img width="1919" height="875" alt="Home" src="https://github.com/user-attachments/assets/4b6b1adf-2181-422e-aaa8-d2a080b116b8" />
-<img width="1919" height="877" alt="category" src="https://github.com/user-attachments/assets/6e207f02-0ce0-405d-8cb4-aed62fa1a606" />
-<img width="1906" height="871" alt="navigation" src="https://github.com/user-attachments/assets/9dba4525-4e99-484b-b0c9-13cbd467335e" />
-<img width="1913" height="885" alt="image" src="https://github.com/user-attachments/assets/6891fc2a-6057-4d6d-a604-4ea1993230a3" />
-
-
+| Section                                | Command / Description                                                                      | Screenshot(s)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| -------------------------------------- | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Backend**                            | `npm run start:dev`                                                                        | <img width="1919" height="1008" src="https://github.com/user-attachments/assets/242ca7f6-aae5-4ab0-a0cc-c221a124ebf6" />                                                                                                                                                                                                                                                                                                                                                                                       |
+| **Crawler – Navigation**               | `npm run scrape:navigation -- --backend http://localhost:4000 --apikey supersecretkey`     | <img width="1683" height="807" src="https://github.com/user-attachments/assets/d4e3539e-7bd4-4fbb-83ce-8e2dacde01d1" /> <br> <img width="1654" height="841" src="https://github.com/user-attachments/assets/0c7f47cc-839b-45c2-ad40-56695056b9ec" />                                                                                                                                                                                                                                                           |
+| **Crawler – Categories**               | `npm run scrape:categories -- --backend http://localhost:4000 --apikey supersecretkey`     | <img width="1668" height="797" src="https://github.com/user-attachments/assets/dad6f0dd-e362-4be8-9ba9-56e43360e41d" /> <br> <img width="1632" height="749" src="https://github.com/user-attachments/assets/606a546d-3ab6-4533-9375-da7f27863608" />                                                                                                                                                                                                                                                           |
+| **Crawler – Product List**             | `npm run scrape:productList -- --backend http://localhost:4000 --apikey supersecretkey`    | <img width="1297" height="712" src="https://github.com/user-attachments/assets/229274e2-8d97-4f4b-9c4d-2b6b06ce902d" /> <br> <img width="1637" height="663" src="https://github.com/user-attachments/assets/e847e2e0-2f9b-4b3a-827a-5b39c8ceebf5" />                                                                                                                                                                                                                                                           |
+| **Crawler – Product Details**          | `npm run scrape:productDetails -- --backend http://localhost:4000 --apikey supersecretkey` | <img width="1633" height="642" src="https://github.com/user-attachments/assets/3153a425-6eeb-4e63-bdee-46049ae8fdfe" /> <br> <img width="1626" height="614" src="https://github.com/user-attachments/assets/76d3c34d-2685-4ed9-8241-ef529211da86" />                                                                                                                                                                                                                                                           |
+| **Frontend – Navigation & Categories** | UI display of navigation and categories                                                    | <img width="1919" height="871" src="https://github.com/user-attachments/assets/2cc5eb2d-b574-4a48-a575-c584c30d63fa" /> <br> <img width="1891" height="867" src="https://github.com/user-attachments/assets/dfff3f22-10ee-441b-be75-f1d18bc3c581" /> <br> <img width="1888" height="867" src="https://github.com/user-attachments/assets/aca653c7-6c0c-48a1-9f54-7240da9c7af0" /> <br> <img width="1895" height="873" src="https://github.com/user-attachments/assets/4ffbc5d4-879b-49c6-9c6f-f2c27371cebb" /> |
+| **Frontend – Products**                | UI display of products                                                                     | <img width="1919" height="857" src="https://github.com/user-attachments/assets/fe95386f-7a5d-4b59-8872-f48d7b2ae292" /> <br> <img width="1919" height="868" src="https://github.com/user-attachments/assets/a97d34b0-31a7-4b33-89fe-b49c826c366e" />                                                                                                                                                                                                                                                           |
+| **Database – Views**                   | Postgres data screenshots                                                                  | <img width="1919" height="875" src="https://github.com/user-attachments/assets/4b6b1adf-2181-422e-aaa8-d2a080b116b8" /> <br> <img width="1919" height="877" src="https://github.com/user-attachments/assets/6e207f02-0ce0-405d-8cb4-aed62fa1a606" /> <br> <img width="1906" height="871" src="https://github.com/user-attachments/assets/9dba4525-4e99-484b-b0c9-13cbd467335e" /> <br> <img width="1913" height="885" src="https://github.com/user-attachments/assets/6891fc2a-6057-4d6d-a604-4ea1993230a3" /> |
+| **Docker – Services**                  | Running Redis & Postgres                                                                   | <img width="1904" height="994" src="https://github.com/user-attachments/assets/af174c4b-a7b6-4d7d-bdc5-01d2e50ae2f5" /> <br> <img width="1895" height="994" src="https://github.com/user-attachments/assets/ef563113-70bc-4dff-b299-b33387d7d883" />                                                                                                                                                                                                                                                           |
